@@ -1,13 +1,13 @@
 {
   "board": [
     "X",
-    " ",
+    "O",
     " ",
     " ",
     "X",
     " ",
     "O",
-    " ",
+    "X",
     "O"
   ],
   "stats": {
@@ -17,6 +17,7 @@
     "human": 0
   },
   "recent": [
+    "Satyamkumarjha4 → 8",
     "Satyamkumarjha4 → 1",
     "Satyamkumarjha4 → 5"
   ],

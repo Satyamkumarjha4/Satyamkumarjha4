@@ -1,20 +1,77 @@
-<h1 align="center">Hi 👋, I'm Satyam Kumar Jha</h1>
-<h3 align="center">A passionate AIML Enthusiast from India</h3>
-
-- 🌱 I’m currently learning **AIML tools and NLP**
-
-- 📫 How to reach me **satyamjha4@gmail.com**
-
-- ⚡ Fun fact **Equality!!! WHAT A JOKE.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/satyamkumrjha4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="satyamkumrjha4" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/boot.svg" width="100%" alt="A terminal runs python -m satyam: it loads a graph of curiosity, coffee and code, binds LangGraph, Python and automation, and reports: building agents that survive production." />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+<h3 align="center">Hey, I'm Satyam 👋 I make LLMs do actual work.</h3>
+<p align="center"><sub>agentic systems · LangGraph · automation · Delhi, India</sub></p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=satyamkumarjha4&show_icons=true&locale=en&layout=compact" alt="satyamkumarjha4" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/satyamkumarjha4"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=79c0ff" alt="LinkedIn" /></a>
+  <a href="mailto:satyamjha4@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=7ee787" alt="Email" /></a>
+  <a href="https://satyamportfolio-seven.vercel.app"><img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=ffa657" alt="Website" /></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=satyamkumarjha4&" alt="satyamkumarjha4" /></p>
+---
+
+### ⚙️ How I build things (as a graph, obviously)
+
+```mermaid
+flowchart LR
+    idea([☕ idea]) --> proto[hack a prototype]
+    proto --> check{does it break?}
+    check -- "yes, obviously" --> trace[read the traceback]
+    trace --> proto
+    check -- "not anymore" --> tests[write the tests]
+    tests --> ship([🚀 ship it])
+    ship -. "users find a new way" .-> check
+```
+
+### 🎮 Beat my bot
+
+Click any empty square. It opens an issue: press **Create**, and a GitHub Action plays your move, my minimax bot answers, and this board updates in about a minute. Everyone plays the same board.
+
+<!-- TTT:START -->
+<div align="center">
+<table>
+<tr><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C1&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C2&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C3&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td></tr>
+<tr><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C4&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C5&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C6&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td></tr>
+<tr><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C7&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C8&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td><td align="center" width="64" height="64"><a href="https://github.com/Satyamkumarjha4/Satyamkumarjha4/issues/new?title=ttt%7Cmove%7C9&body=Just+press+%22Create%22.+The+bot+answers+in+about+a+minute.">⬜</a></td></tr>
+</table>
+<sub><b>0</b> games · bot wins <b>0</b> · draws <b>0</b> · humans <b>0</b> <i>(it can't lose. prove me wrong.)</i></sub>
+<br><sub>recent moves: <i>no moves yet: be first</i></sub>
+</div>
+<!-- TTT:END -->
+
+<details>
+<summary><b>🧰 Toolbox</b></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts,html,css,react,nextjs,django,flask&theme=dark" alt="Python, C++, C, JavaScript, TypeScript, HTML, CSS, React, Next.js, Django, Flask" />
+<br>
+<img src="https://skillicons.dev/icons?i=sklearn,mongodb,mysql,postgres,sqlite,git,bash,linux,postman,figma&theme=dark" alt="scikit-learn, MongoDB, MySQL, PostgreSQL, SQLite, Git, Bash, Linux, Postman, Figma" />
+
+**LLM side:** LangGraph · LangChain · multi-agent orchestration · RAG · tool calling · vision LLMs · pandas · seaborn
+
+</details>
+
+<details>
+<summary><b>🛰️ Currently</b></summary>
+<br>
+
+- wiring multi-agent systems where every step is a node you can inspect, retry and test
+- turning "can an LLM do this?" into automation that runs without me watching
+- final year of B.Tech CSE at MAIT, Delhi
+
+</details>
+
+<details>
+<summary><b>💬 Ask me about</b></summary>
+<br>
+
+- why your agent loops forever (it's the state, it's always the state)
+- state machines over one giant prompt
+- Python. For everything. Yes, even in interviews.
+
+</details>
+
+<p align="center"><sub>part of this README is run by a bot. be nice to it.</sub></p>

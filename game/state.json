@@ -2,8 +2,8 @@
   "board": [
     "X",
     "O",
-    " ",
-    " ",
+    "X",
+    "O",
     "X",
     " ",
     "O",
@@ -17,6 +17,7 @@
     "human": 0
   },
   "recent": [
+    "Satyamkumarjha4 → 3",
     "Satyamkumarjha4 → 8",
     "Satyamkumarjha4 → 1",
     "Satyamkumarjha4 → 5"

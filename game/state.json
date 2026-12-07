@@ -1,26 +1,27 @@
 {
   "board": [
-    "X",
-    "O",
-    "X",
-    "O",
-    "X",
     " ",
-    "O",
-    "X",
-    "O"
+    " ",
+    " ",
+    " ",
+    " ",
+    " ",
+    " ",
+    " ",
+    " "
   ],
   "stats": {
-    "games": 0,
+    "games": 1,
     "ai": 0,
-    "draw": 0,
+    "draw": 1,
     "human": 0
   },
   "recent": [
+    "Satyamkumarjha4 → 6",
     "Satyamkumarjha4 → 3",
     "Satyamkumarjha4 → 8",
     "Satyamkumarjha4 → 1",
     "Satyamkumarjha4 → 5"
   ],
-  "last": ""
+  "last": "last game: draw"
 }
